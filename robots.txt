@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /figurines.html
+Sitemap: https://clearerdays.app/sitemap.xml
