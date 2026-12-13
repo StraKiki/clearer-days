@@ -8,7 +8,7 @@
   const grid=document.getElementById('petgrid'),evo=document.getElementById('evo'),cap=document.getElementById('evoCap');
   let sel='potty';
   function paintEvo(){if(!evo)return;evo.innerHTML=[0,1,2,3,4,5,6].map(s=>`<span>${svg(sel,s,s===6?'happy':'')}</span>`).join('');cap.textContent=N[sel][li()]+' – '+EVO[li()]}
-  function paint0(){document.querySelectorAll('[data-shot]').forEach(i=>{const s='img/shots/'+i.dataset.shot+'_'+lang()+'.webp';if(i.getAttribute('src')!==s)i.src=s})}
+  function paint0(){document.querySelectorAll('[data-shot]').forEach(i=>{const s='img/shots/'+i.dataset.shot+'_'+lang()+'.webp?v=2';if(i.getAttribute('src')!==s)i.src=s})}
   function paint(){paint0();
     if(grid)grid.innerHTML=Object.keys(N).map((id,i)=>`<button class="pc${i>8?' sp':''}${id===sel?' on':''}" data-id="${id}" aria-label="${N[id][li()]}">${svg(id,3,'')}<b>${N[id][li()]}</b></button>`).join('');
     paintEvo()}
