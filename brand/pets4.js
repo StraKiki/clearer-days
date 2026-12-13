@@ -21,6 +21,8 @@ const PAL={
  vizilo:{L:'#d7cdf3',M:'#aa9bda',D:'#8473be',O:'#31255d',B:'#ece6fb',Bd:'#cdc2ee',ear:'#ffb3c7'},
  balna:{L:'#add5ff',M:'#4f93e8',D:'#2f6fc9',O:'#0e2a5c',B:'#eef7ff',Bd:'#c3dbf6',water:'#9bdcff'},
  dino:{L:'#c8f1a3',M:'#7fd166',D:'#51aa44',O:'#1d481a',B:'#f5ffe2',Bd:'#cfeaa9',gold:'#ffc35a',goldD:'#f08a1c',goldO:'#774006'},
+ roka:{L:'#ffc9a0',M:'#f47a3c',D:'#d2541d',O:'#5a2410',B:'#fff8ef',Bd:'#f3dcc8',ear:'#4a2a1c',stripe:'#f47a3c',sock:'#4a2a1c'},
+ fonix:{L:'#ffd49a',M:'#ff8a3d',D:'#e8501f',O:'#6b1c0c',B:'#fff4c4',Bd:'#ffd77a',beak:'#ffd75e',beakD:'#f5a81c',beakO:'#7d4306',fl1:'#ffd75e',fl2:'#ff5a3c'},
  sarkany:{L:'#c9b0ff',M:'#9166f2',D:'#6a40d2',O:'#2c186c',B:'#ffe9ad',Bd:'#f3c463',gold:'#ffdc66',goldD:'#f59b19',goldO:'#77470a',mem:'#ffb5e8',memD:'#e07be0'}};
 const skin=(P,c)=>Object.assign({},P,{M:c[0],L:mixc(c[0],'#ffffff',.5),D:c[3],O:mixc(c[3],'#0b0b14',.62),B:mixc(c[1],'#ffffff',.55),Bd:c[1]});
 const SCL=[1,.86,.94,1.02,1.1,1.18,1.26];
@@ -111,6 +113,20 @@ cica(u,P,o){const st=S(P);
   inner:belly(P,30,21,15)+el(0,3,15,9.5,0,P.B)+ln('M0 -55 V-42 M-11 -53 L-8.5 -42.5 M11 -53 L8.5 -42.5',P.stripe,4.4)+ln('M-48 -16 L-36 -13 M-48 -5 L-38 -3.5 M48 -16 L36 -13 M48 -5 L38 -3.5',P.stripe,4),
   front:[-1,1].map(k=>el(13.5*k,43.5,11.5,7.8,0,P.B,st)+ln(`M${10.5*k} 48.5 v-4 M${16*k} 49 v-4.5`,P.O,1.7)).join('')+ln('M-20 2 L-34 -1 M-20 6 L-33 9 M20 2 L34 -1 M20 6 L33 9',P.O,1.5,.55),
   face:{mouth:'w',nose:'pink',teeth:'fang',my:2,ey:-16},sit:1}},
+roka(u,P,o){const st=S(P),Q=SP.cica(u,P,o);
+ const tail='M34 36 C62 52 92 30 80 -12',fl='M-43 -14 Q-54 -12 -62 -5 Q-54 -5 -51 -1 Q-57 3 -60 10 Q-48 9 -39 5 Z';
+ Q.back=ln(tail,P.O,27)+ln(tail,P.M,21)+ln('M84.5 6 C85 0 83 -7 80 -12',P.B,21)+ln('M84.5 6 C85 0 83 -7 80 -12',P.O,3,.0)
+   +pa('M-46 -22 Q-54 -58 -40 -80 Q-20 -68 -4 -47 Z',P.M,st)+pa('M-41 -36 Q-45 -58 -38.500 -70 Q-27 -60 -17 -47 Z',P.ear)
+   +pa('M46 -22 Q54 -58 40 -80 Q20 -68 4 -47 Z',P.D,st)+pa('M41 -36 Q45 -58 38.500 -70 Q27 -60 17 -47 Z',P.ear)
+   +pa(fl,P.B,st)+pa(mx(fl),P.B,st);
+ Q.inner=belly(P,30,21,15)+el(0,5,19,12,0,P.B);
+ Q.front=[-1,1].map(k=>el(13.500*k,43.500,11.500,7.800,0,P.sock,st)).join('')+ln('M-20 2 L-34 -1 M-20 6 L-33 9 M20 2 L34 -1 M20 6 L33 9',P.O,1.500,.55);
+ return Q},
+fonix(u,P,o){const st=S(P),Q=SP.csipi(u,P,o),f1=`url(#gf${u})`;
+ Q.defs=(Q.defs||'')+grad('gf'+u,P.fl1,P.fl2,.5,1);
+ Q.top=pa('M-14 -48 C-22 -64 -12 -76 -6 -84 C-4 -74 2 -72 4 -92 C12 -82 14 -72 12 -64 C18 -68 22 -74 22 -80 C28 -68 24 -56 16 -48 Z',f1,st);
+ Q.back=pa('M32 22 C56 14 78 -6 86 -30 C90 -12 84 4 74 14 C86 12 94 6 98 -2 C98 16 86 32 68 38 C80 40 88 38 94 34 C84 48 62 50 32 40 Z',f1,st)+ln('M42 28 C58 22 72 10 80 -6 M44 33 C60 32 76 26 86 16',P.O,1.600,.45);
+ return Q},
 kutya(u,P,o){const st=S(P);
  const ear='M-33 -47 C-50 -48 -60 -30 -57 -8 C-56 2 -46 4 -42 -4 C-39 -12 -38 -28 -33 -47 Z';
  return{back:tailS('M38 36 C56 37 66 24 63 5',P,9.5,P.D),
