@@ -102,7 +102,7 @@ body:not(.home) .top{position:sticky;background:var(--night)}
 .footin p{margin:0}
 .foot a{color:#e7eef0}.foot .mut{color:#7f979d;flex-basis:100%}
 .doc{max-width:760px;padding-top:44px;padding-bottom:30px}
-.doc h1{font-size:36px}.doc h2{font-size:21px;margin-top:1.6em}
+.doc{overflow-wrap:break-word;hyphens:auto}.doc h1{font-size:clamp(28px,8vw,36px)}.doc h2{font-size:21px;margin-top:1.6em}
 .doc li{margin:.3em 0}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .js .rv.in{opacity:1;transform:none}
