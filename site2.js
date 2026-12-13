@@ -17,7 +17,11 @@
   if(nav&&'IntersectionObserver' in window){const links=[...nav.querySelectorAll('a[href^="#"]')];
     const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
     links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s)})}
-  const d=document.querySelector('[data-t="desc"]'),m=document.querySelector('meta[name="description"]');
+  const th=$('thm');if(th)th.onclick=()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('cd-theme',n)}catch(e){}};
+  const tk2=document.body.dataset.titleKey,ot=document.title;
+  const ttl=()=>{if(!tk2)return;const l=document.documentElement.lang;try{document.title=(typeof T!=='undefined'&&T[l]&&T[l][tk2])||ot}catch(e){}};ttl();
+  new MutationObserver(ttl).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  const d=document.querySelector('[data-t="desc"],[data-t^="lpD_"]'),m=document.querySelector('meta[name="description"]');
   const upd=()=>{if(d&&m)m.setAttribute('content',d.textContent.trim())};upd();
   new MutationObserver(upd).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();

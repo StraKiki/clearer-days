@@ -9,5 +9,8 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://clearerdays.app/?lang=nl"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://clearerdays.app/?lang=pl"/>
   </url>
+  <url><loc>https://clearerdays.app/cannabis.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://clearerdays.app/smoking.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://clearerdays.app/alcohol.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://clearerdays.app/privacy.html</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>

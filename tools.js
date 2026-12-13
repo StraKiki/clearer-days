@@ -16,7 +16,7 @@
 
   /* --- test-idővonal --- */
   const STEPS=[1/3,1,8,12,24,48,72,96,144,168,336,504,672,1440,2160,4380,6570,8760,17520,43800,87600];
-  let app='weed';
+  let app=document.body.dataset.app||'weed';if(document.body.dataset.app)document.querySelectorAll('.tools .chips').forEach(c=>c.hidden=true);
   function fmtH(h){const l=LOC[lang()];const f=(n,u)=>new Intl.NumberFormat(l,{style:'unit',unit:u,unitDisplay:'long'}).format(n);
     if(h<1)return f(Math.round(h*60),'minute');if(h<24)return f(Math.round(h),'hour');if(h<168)return f(Math.round(h/24),'day');
     if(h<720)return f(Math.round(h/168),'week');if(h<8760)return f(Math.round(h/730),'month');return f(Math.round(h/8760),'year')}
