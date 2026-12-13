@@ -5,8 +5,13 @@
   const q=new URLSearchParams(location.search),pet=q.get('pet'),code=(q.get('code')||'').replace(/[^A-Za-z0-9-]/g,'').slice(0,20);
   const li=()=>{const v=LI[document.documentElement.lang];return v==null?1:v};
   const grid=document.getElementById('figgrid');
-  function paint(){const sp=(typeof T!=='undefined'&&T[document.documentElement.lang]&&T[document.documentElement.lang].figSpecial)||'Milestone edition';
-    grid.innerHTML=Object.keys(N).map(id=>{const s=SP.includes(id);return `<div class="pc${s?' sp':''}${id===pet?' on':''}"><svg viewBox="0 0 200 200" aria-hidden="true">${petSvg(id,s?5:3,id===pet?'happy':'')}</svg><b>${N[id][li()]}</b>${s?`<small>${sp}</small>`:''}</div>`}).join('')}
+  const KIND={axo:'figTro',gekko:'figPod',vizilo:'figTro',balna:'figPod',dino:'figPod',sarkany:'figCro'},EN={figTro:'Milestone edition · with trophy',figPod:'Milestone edition · on a podium',figCro:'Milestone edition · with crown'};
+  const tx=k=>{const d=typeof T!=='undefined'&&T[document.documentElement.lang];return(d&&d[k])||EN[k]};
+  let sel=N[pet]?pet:'potty';const evo=document.getElementById('figEvo'),cap=document.getElementById('figEvoCap');
+  function paintEvo(){evo.innerHTML=[1,2,3,4,5,6].map(s=>`<span><svg viewBox="0 0 200 200" aria-hidden="true">${petSvg(sel,s,'')}</svg></span>`).join('');cap.textContent=N[sel][li()]+(KIND[sel]?' – '+tx(KIND[sel]):'')}
+  function paint(){
+    grid.innerHTML=Object.keys(N).map(id=>{const s=SP.includes(id);return `<button class="pc${s?' sp':''}${id===sel?' on':''}" data-id="${id}"><svg viewBox="0 0 200 200" aria-hidden="true">${petSvg(id,s?(KIND[id]==='figCro'?5:4):3,id===sel?'happy':'')}</svg><b>${N[id][li()]}</b>${s?`<small>${tx(KIND[id]).split(' · ')[1]||''}</small>`:''}</button>`}).join('');paintEvo()}
+  grid.addEventListener('click',e=>{const b=e.target.closest('.pc');if(!b)return;sel=b.dataset.id;paint()});
   paint();new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   if(code&&SP.includes(pet)){document.getElementById('figCodeV').textContent=code;document.getElementById('figCode').hidden=false}
   const on=grid.querySelector('.on');if(on)on.scrollIntoView({block:'center'});

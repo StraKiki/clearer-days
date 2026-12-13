@@ -85,7 +85,7 @@ body:not(.home) .top{position:sticky;background:var(--night)}
 .pc b{display:block;font-size:12.5px;font-weight:600;margin-top:-4px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pc.sp b::after{content:" ★";color:#c9952a}
 .aura{opacity:.5}
-.figdoc{max-width:860px}.figgrid{margin-top:26px}.figgrid .pc{cursor:default}.figgrid .pc small{display:block;font-size:11px;color:#a57a16;font-weight:600}.figcode{background:#fff;border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:12px;padding:14px 18px}.figcode b{letter-spacing:.06em;user-select:all}
+.figdoc{max-width:860px}.figgrid{margin-top:26px}.figgrid .pc{cursor:pointer}.figinfo{font-weight:600;margin:18px 0 0}.figdoc .evo{margin-top:16px}.figgrid .pc small{display:block;font-size:11px;color:#a57a16;font-weight:600}.figcode{background:#fff;border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:12px;padding:14px 18px}.figcode b{letter-spacing:.06em;user-select:all}
 .faq{margin-top:30px;border-top:1px solid var(--line);max-width:860px}
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-weight:800;font-size:18.5px;position:relative}
