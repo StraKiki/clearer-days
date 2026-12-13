@@ -12,12 +12,13 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0a1e2b">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=1797170709">
+<link rel="stylesheet" href="style.css?v=1797171100">
 </head>
 <body class="home">
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="./"><img class="logo" src="img/logo.png" alt=""><b data-t="brand">Clearer Days</b></a>
+    <nav class="nav" aria-label="Sections"><a href="#apps" data-t="appsK">The apps</a><a href="#how" data-t="howK">How it works</a><a href="#inside" data-t="featK">Inside</a><a href="#faq" data-t="faqK">Questions</a></nav>
     <nav class="langs" aria-label="Language"><button data-lang="hu">HU</button><button data-lang="en">EN</button><button data-lang="nl">NL</button></nav>
   </div>
 </header>
@@ -46,7 +47,7 @@
   </div>
 </section>
 
-<section class="wrap sec">
+<section class="wrap sec" id="apps">
   <p class="kick" data-t="appsK">The apps</p>
   <h2 class="sech" data-t="appsH">Three apps, one approach</h2>
   <div class="apps">
@@ -56,7 +57,7 @@
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="how">
   <div class="wrap">
     <p class="kick" data-t="howK">How it works</p>
     <h2 class="sech" data-t="howH">You set the goal. The app keeps you on track.</h2>
@@ -68,24 +69,30 @@
   </div>
 </section>
 
+<section class="wrap sec" id="inside">
+  <p class="kick" data-t="featK">Inside</p>
+  <h2 class="sech" data-t="featH">Tools that actually help</h2>
+  <div class="inside">
+    <div class="tabs" role="tablist">
+      <button class="tabb on" data-in="naplo" role="tab"><h3 data-t="i1">Your calendar</h3><p data-t="i1p">Every day at a glance: clear days, days within your limit and days over it. Tap any day to log or correct it.</p></button>
+      <button class="tabb" data-in="sovargas" role="tab"><h3 data-t="i2">When a craving hits</h3><p data-t="i2p">Urge surfing with a timer, breathing and short distractions. A craving comes like a wave – and passes.</p></button>
+      <button class="tabb" data-in="prog" role="tab"><h3 data-t="i3">A 14-day programme</h3><p data-t="i3p">One five-minute lesson a day on motivation, triggers, if-then plans and more – drawn from CBT and motivational techniques.</p></button>
+      <button class="tabb" data-in="stat" role="tab"><h3 data-t="i4">Patterns, not judgement</h3><p data-t="i4p">This week against last week, your hardest day, your most common trigger – with plain suggestions on what to do about it.</p></button>
+    </div>
+    <div class="phone big"><img id="inShot" data-shot="in_naplo" alt="" loading="lazy" width="585" height="1200"></div>
+  </div>
+  <div class="feats">
+    <div class="rv"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><h3 data-t="f5">Private by design</h3><p data-t="f5p">No ads, no tracking, no account. Your data stays on your phone. A PIN lock is optional.</p></div>
+    <div class="rv"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="17" cy="10" r="2.500"/><path d="M2.500 19c.500-3 2.700-4.500 5.500-4.500s5 1.500 5.500 4.500M15 15c2.800-.300 5.500.800 6.500 4"/></svg><h3 data-t="f4">Buddy mode</h3><p data-t="f4p">Share your progress with a friend using a code – no server, no account.</p></div>
+    <div class="rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.800 3 2.800 15 0 18M12 3c-2.800 3-2.800 15 0 18"/></svg><h3 data-t="f6">Hungarian, English, Dutch</h3><p data-t="f6p">All three apps speak all three languages.</p></div>
+  </div>
+</section>
+
 <section class="wrap sec">
   <blockquote class="nopress rv">
     <h2 data-t="npH">No pressure</h2>
     <p data-t="npP">These apps can help, but they aren't magic: you make the change, at your own pace. You don't have to quit – it's completely fine to cut down, or simply keep an eye on your habits. Slips are part of the journey: log them honestly and carry on.</p>
   </blockquote>
-</section>
-
-<section class="wrap sec">
-  <p class="kick" data-t="featK">Inside</p>
-  <h2 class="sech" data-t="featH">Tools that actually help</h2>
-  <div class="feats">
-    <div class="rv"><svg viewBox="0 0 24 24"><path d="M2 14c2.500 0 2.500-4 5-4s2.500 4 5 4 2.500-4 5-4 2.500 4 5 4M2 19c2.500 0 2.500-3 5-3s2.500 3 5 3 2.500-3 5-3 2.500 3 5 3"/></svg><h3 data-t="f2">Help with cravings</h3><p data-t="f2p">Urge surfing, breathing exercises and calming mini-games for the hard moments.</p></div>
-    <div class="rv"><svg viewBox="0 0 24 24"><path d="M4 5.500C4 4.700 4.700 4 5.500 4H11v15H5.500A1.500 1.500 0 0 0 4 20.500zM20 5.500c0-.800-.700-1.500-1.500-1.500H13v15h5.500a1.500 1.500 0 0 1 1.500 1.500z"/></svg><h3 data-t="f3">Short daily lessons</h3><p data-t="f3p">Five-minute lessons based on proven methods like CBT and relapse prevention.</p></div>
-    <div class="rv"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3 data-t="f7">Honest statistics</h3><p data-t="f7p">See your days, times and triggers at a glance – and what you have saved.</p></div>
-    <div class="rv"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><h3 data-t="f5">Private by design</h3><p data-t="f5p">No ads, no tracking, no account. Your data stays on your phone. A PIN lock is optional.</p></div>
-    <div class="rv"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="17" cy="10" r="2.500"/><path d="M2.500 19c.500-3 2.700-4.500 5.500-4.500s5 1.500 5.500 4.500M15 15c2.800-.300 5.500.800 6.500 4"/></svg><h3 data-t="f4">Buddy mode</h3><p data-t="f4p">Share your progress with a friend using a code – no server, no account.</p></div>
-    <div class="rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.800 3 2.800 15 0 18M12 3c-2.800 3-2.800 15 0 18"/></svg><h3 data-t="f6">Hungarian, English, Dutch</h3><p data-t="f6p">All three apps speak all three languages.</p></div>
-  </div>
 </section>
 
 <section class="petsec">
@@ -101,7 +108,7 @@
   </div>
 </section>
 
-<section class="wrap sec">
+<section class="wrap sec" id="faq">
   <p class="kick" data-t="faqK">Questions</p>
   <h2 class="sech" data-t="faqH">Good to know</h2>
   <div class="faq">
@@ -128,8 +135,8 @@
     <p class="mut" data-t="made">Made by Creature Forge Studio, Delft, the Netherlands.</p>
   </div>
 </footer>
-<script src="pets.js?v=1797170709"></script>
-<script src="i18n.js?v=1797170709"></script>
-<script src="site.js?v=1797170709"></script>
+<script src="pets.js?v=1797171100"></script>
+<script src="i18n.js?v=1797171100"></script>
+<script src="site.js?v=1797171100"></script>
 </body>
 </html>
