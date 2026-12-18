@@ -241,3 +241,5 @@ html[data-theme=dark] .nopress p{color:#c9d8dc}
 .shr-ok{min-height:1.3em;margin-top:8px!important;font-weight:700;color:var(--teal)!important}
 @media (max-width:440px){.shrb{display:none}}
 /*/S-CSS*/
+
+/*PLAY*/a.soon{text-decoration:none;transition:transform .15s,box-shadow .15s}a.soon:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(242,181,58,.35)}a.soon::before{content:"▶ ";font-size:.85em}.more.play{margin-left:14px}
